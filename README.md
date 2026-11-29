@@ -22,7 +22,27 @@ English name, the Chinese name, its DSM-5 category, and a one-line plain-languag
 | `english_name` | string | `Major depressive disorder` |
 | `zh_name` | string | `重性抑郁障碍` |
 | `category` | string | `Depressive Disorders` |
-| `definition` | string | `Episodes of persistent low mood or loss of interest that disrupt functioning.` |
+| `definition` | string | `Episodes of persistent low mood or loss of interest that disturb functioning.` |
+
+## Categories covered
+
+| Category | Count |
+|---|---|
+| Anxiety Disorders | 7 |
+| Feeding and Eating Disorders | 5 |
+| Obsessive-Compulsive and Related Disorders | 5 |
+| Trauma- and Stressor-Related Disorders | 3 |
+| Neurodevelopmental Disorders | 3 |
+| Bipolar and Related Disorders | 3 |
+| Schizophrenia Spectrum and Other Psychotic Disorders | 3 |
+| Sleep-Wake Disorders | 3 |
+| Depressive Disorders | 3 |
+| Personality Disorders | 2 |
+| Dissociative Disorders | 2 |
+| Somatic Symptom and Related Disorders | 2 |
+| Elimination Disorders | 2 |
+| Disruptive, Impulse-Control, and Conduct Disorders | 2 |
+| Substance-Related and Addictive Disorders | 1 |
 
 ## Quick start
 
